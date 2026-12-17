@@ -114,9 +114,7 @@
 
                 <!-- Desktop CTA Buttons -->
                 <div class="hidden md:flex items-center gap-3 shrink-0">
-                    <button onclick="window.location.href='https://breathingpoint.in/care/'" class="px-4 py-2 rounded-xl text-sm font-semibold text-tealdeep border border-sageborder hover:bg-sagesoft transition-colors">
-                        Join as Provider
-                    </button>
+                   
                     <button onclick="window.location.href='https://breathingpoint.in/care/'" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-terracotta hover:bg-terracottahover shadow-soft transition-colors">
                         Explore Care
                     </button>
@@ -517,6 +515,10 @@
                     <h3 class="font-display font-bold text-xl text-slatedark mb-4">Core Family &amp; Local Foundations</h3>
                     <ul class="space-y-3 text-sm text-slatemuted">
                         <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-terracotta shrink-0 mt-1"></i><span>Family health records, report uploads, and AI-assisted report summaries for review support.</span></li>
+<li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Doctor discovery, specialty-based booking, and cross-city online specialist consultations.</span></li>
+                        <li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Dedicated emergency profile, scheduled check-ins, and missed check-in notices.</span></li>
+                        <li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Wearable monitoring integration as a Pro feature (status to confirm) and flexible distance/home-visit options.</span></li>
+
                         <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-terracotta shrink-0 mt-1"></i><span>Appointment booking, medicine reminders, provider onboarding/approval, and consent-based sharing.</span></li>
                         <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-terracotta shrink-0 mt-1"></i><span>Authorised family care partner access, configurable vital alerts, and opt-in check-ins/location sharing.</span></li>
                     </ul>
@@ -527,11 +529,10 @@
                         <span class="w-2 h-2 rounded-full bg-ambergold"></span>
                         PLANNED NEXT
                     </div>
-                    <h3 class="font-display font-bold text-xl text-slatedark mb-4">Upcoming Expansion &amp; Specialist Access</h3>
+                    <h3 class="font-display font-bold text-xl text-slatedark mb-4">Upcoming Expansion &amp; Integration with Pharmacy</h3>
                     <ul class="space-y-3 text-sm text-slatemuted">
-                        <li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Doctor discovery, specialty-based booking, and cross-city online specialist consultations.</span></li>
-                        <li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Dedicated emergency profile, scheduled check-ins, and missed check-in notices.</span></li>
-                        <li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Wearable monitoring integration as a Pro feature (status to confirm) and flexible distance/home-visit options.</span></li>
+                        <li class="flex items-start gap-2.5"><i data-lucide="clock" class="w-4 h-4 text-ambergold shrink-0 mt-1"></i><span>Integration with nearby Pathology lab along appointment at lab/home visit.</span></li>
+                                              
                     </ul>
                 </div>
             </div>
@@ -931,10 +932,10 @@
                 <div>
                     <h4 class="font-display font-bold text-sm uppercase tracking-wider text-teal-200 mb-3">Get Started</h4>
                     <div class="space-y-2.5">
-                        <button onclick="window.location.href='https://breathingpoint.in/care/'" class="w-full py-2.5 px-4 rounded-xl bg-terracotta hover:bg-terracottahover text-white font-semibold text-xs text-left transition-colors">
+                        <button onclick="openModal('family')" class="w-full py-2.5 px-4 rounded-xl bg-terracotta hover:bg-terracottahover text-white font-semibold text-xs text-left transition-colors">
                             Explore Local Care (&le; 6 km)
                         </button>
-                        <button onclick="window.location.href='https://breathingpoint.in/care/'" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs text-left transition-colors">
+                        <button onclick="openModal('practitioner')" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs text-left transition-colors">
                             Register as a Provider
                         </button>
                         <button onclick="openModal('app')" class="w-full py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-xs text-left transition-colors">
